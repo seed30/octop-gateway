@@ -1,0 +1,1 @@
+../../.wally/.cursor/scripts/token_report.py

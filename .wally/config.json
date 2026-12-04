@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build": {
+    "command": "make build",
+    "guide": "",
+    "verify": "make all",
+    "rollback": "make clean",
+    "readiness": "ready",
+    "gaps": []
+  },
+  "it": {
+    "command": "make test-integration",
+    "guide": "",
+    "success_criteria": "All integration tests pass (pytest -m integration exits 0)",
+    "readiness": "pending",
+    "gaps": [
+      "No dedicated IT target environment or deployment target is defined in the candidate files; integration tests require network access to live IM platform services.",
+      "No credential retrieval or provisioning procedure for the IM platform credentials required by integration tests is documented in the candidate files (only generic environment variable names in README)."
+    ]
+  }
+}
