@@ -1,0 +1,1 @@
+../../.wally/.cursor/hooks/cursor_token_collect.py

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "build": {
+    "command": "make build",
+    "guide": "",
+    "verify": "",
+    "rollback": ""
+  },
+  "it": {
+    "command": "make test-integration",
+    "guide": "",
+    "success_criteria": ""
+  },
+  "readiness": "pending",
+  "gaps": [
+    "No explicit verify command was found for the build/publish step",
+    "No rollback command was found for the build/publish step",
+    "No explicit success criteria were found for integration tests"
+  ]
+}
