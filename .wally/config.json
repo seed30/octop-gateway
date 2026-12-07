@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build": {
+    "command": "make build",
+    "guide": "",
+    "verify": "",
+    "rollback": ""
+  },
+  "it": {
+    "command": "make test-integration",
+    "guide": "",
+    "success_criteria": ""
+  },
+  "readiness": "pending",
+  "gaps": [
+    "Build: no explicit verify command or acceptance criteria for build artifacts; ci.yml runs make lint/typecheck/test and release.yml only uploads dist/.",
+    "Build/deploy: no rollback procedure exists; release.yml has no rollback step and make clean only removes local build artifacts.",
+    "Deploy target and credentials are only defined for the GitHub Actions release path (environment: pypi, secrets.PYPI_API_TOKEN); no local deploy entry point or credential source is configured.",
+    "IT: no success criteria, target environment, or credential acquisition method for integration tests; pytest -m integration is marked as requiring network access but no pass criteria or environment is specified."
+  ]
+}
